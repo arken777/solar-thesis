@@ -1,0 +1,12 @@
+#PyTorch z CUDA instalacja osobno (README), potem pip install -r requirements.txt
+
+numpy
+pandas
+pyarrow
+pvlib
+pillow
+tqdm
+matplotlib
+tabulate
+onnx
+onnxruntime
